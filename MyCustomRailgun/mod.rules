@@ -1,0 +1,16 @@
+Name = "My Custom Railgun"
+Author = "Jules"
+Version = "0.1.0"
+Description = "A custom railgun mod."
+Actions =
+[
+	{
+		Action = Add
+		AddTo = "<./Data/ships/terran/terran.rules>/Parts"
+		ToAdd
+		[
+			&<railgun_launcher/railgun_launcher.rules>
+			&<railgun_accelerator/railgun_accelerator.rules>
+		]
+	}
+]
